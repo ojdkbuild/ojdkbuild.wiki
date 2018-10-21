@@ -13,27 +13,27 @@ In GNU/Linux, kernel provides strong ABI compatibility guaranties. Linux user-sp
 
 This situation with ABI in Linux forces software vendors to choose a way, how their software is going to use third-party libraries:
 
-1. linux package way: use system libraries from Linux package repositories; this requires to re-build the software for every major version of Linux distribution; at the same time it shifts the burden of maintaining third-party libraries onto Linux distro maintainers and also allows end-users to update their local third-party libraries (e.g. with security fixes) themselves
+1. _linux package way_: use system libraries from Linux package repositories; this requires to re-build the software for every major version of Linux distribution; at the same time it shifts the burden of maintaining third-party libraries onto Linux distro maintainers and also allows end-users to update their local third-party libraries (e.g. with security fixes) themselves
 
-2. portable binary way: integrate all the third-party libraries into their software and use as minimal dependencies from Linux user-space as possible; this way the chosen versions of third-party libraries are usually placed in-tree into the project repository and then maintained as a part of this project
+2. _portable binary way_: integrate all the third-party libraries into their software and use as minimal dependencies from Linux user-space as possible; this way the chosen versions of third-party libraries are usually placed in-tree into the project repository and then maintained as a part of this project
 
 
 OpenJDK and third-party libraries
 ---------------------------------
 
-Upstream OpenJDK project chosen the "portable binary" variant. OpenJDK dependencies are not numerous (if we won't count dependencies for [OpenJFX](https://wiki.openjdk.java.net/display/OpenJFX/Main)). OpenJDK 8 keeps in-tree source code for zlib, giflib, libpng, libjpeg and parts of NSS (for elliptic cryptography) libraries.
+Upstream OpenJDK project has chosen the "portable binary" variant. OpenJDK dependencies are not numerous (if we won't count dependencies for [OpenJFX](https://wiki.openjdk.java.net/display/OpenJFX/Main)). OpenJDK 8 keeps in-tree source code for zlib, giflib, libpng, libjpeg and parts of NSS (for elliptic cryptography) libraries.
 
 All these libraries are built during the build of OpenJDK itself and bundled as parts of OpenJDK distribution.
 
-Besides the libraries, OpenJDK also bundles with it some resources, that are usually exist in operating system is some form - timezone data files and a set of root certificate authorities (for TLS networking).
+Besides the libraries, OpenJDK also bundles with it some resources, that are usually exist in operating system in some form - timezone data files and a set of root certificate authorities (for TLS networking).
 
 
 OpenJDK packages in Linux
 -------------------------
 
-In popular Linux distributions (RHEL/CentOS, Ubuntu and some others) OpenJDK packages are not based directly on upstream OpenJDK sources. For OpenJDK 6 and 7 they were based on [IcedTea](https://en.wikipedia.org/wiki/IcedTea) source code. For OpenJDK 8 upstream source code is used, but it is adjusted with local patches (that may be quite numerous).
+In popular Linux distributions (RHEL/CentOS, Ubuntu and some others) OpenJDK packages are not based directly on upstream OpenJDK sources. For OpenJDK 6 and 7 they were based on [IcedTea](https://en.wikipedia.org/wiki/IcedTea) source code. For OpenJDK 8 package upstream source code is used, but it is adjusted with local patches (that may be quite numerous).
 
-These adjustments, besides other things, are added to better integrate OpenJDK into the Linux user-space. In-tree dependency libraries and bundled resources are not used on Linux - system libraries and resources are used instead. To integrate OpenJDK with system libraries, Linux packages maintainers are effectively undoing the upstream work that integrated these libraries. Resulting OpenJDK packages are much less portable, than upstream OpenJDK builds, because they depend on ABI of system libraries. But that is not a problem for OpenJDK packages, because they are integral parts of OS and are rebuilt from source for newer distro versions the same way as any other Linux package.
+These adjustments, besides other things, are added to better integrate OpenJDK into the Linux user-space environment. In-tree dependency libraries and bundled resources are not used on Linux - system libraries and resources are used instead. To integrate OpenJDK with system libraries, Linux packages maintainers are effectively undoing the upstream work that integrated these libraries in-tree. Resulting OpenJDK packages are much less portable than upstream OpenJDK builds, because they depend on ABI of system libraries. But that is not a problem for OpenJDK packages, because they are integral parts of OS and are rebuilt from source for newer distro versions the same way as any other Linux package.
 
 
 OpenJDK on Linux and behavioral differences

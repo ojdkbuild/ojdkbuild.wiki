@@ -30,7 +30,11 @@ OpenJDK 11 installation features
  - `jdk`: the same files ZIP bundle contains
  - `jdk_registry_standard`: registry keys:
 
-    `HKLM\Software\JavaSoft\Java Development Kit\<version>`, entries:
+    `HKLM\Software\JavaSoft\JDK`, entries:
+
+     - `CurrentVersion`: `<version>`
+
+    `HKLM\Software\JavaSoft\JDK\<version>`, entries:
 
      - `JavaHome`: `[INSTALLDIR]`
      - `RuntimeLib`: `[INSTALLDIR]\bin\server\jvm.dll`

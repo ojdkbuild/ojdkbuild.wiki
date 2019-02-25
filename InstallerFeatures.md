@@ -22,6 +22,7 @@ OpenJDK 8 installation features
  - `webstart`: WebStart files, installer into `[INSTALLDIR]\webstart`
  - `webstart_registry`: association for JNLP files and `jnlp://` URLs
  - `webstart_env`: appends `[INSTALLDIR]\webstart` to system `PATH` environment variable
+ - `webstart_migrate`: migrate WebStart local settings and cache on update
  - `update_notifier`: notifier files and Task Scheduler tasks for it
 
 OpenJDK 11 installation features

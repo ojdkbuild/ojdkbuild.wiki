@@ -23,7 +23,11 @@ Clone the top level repository:
     git clone https://github.com/ojdkbuild/ojdkbuild
     cd ojdkbuild
 
-This repository contains a number of submodules, to get all of them run:
+During the development, some build configurations may be broken in the latest `master` branch. It may be better to use one of [release tags](https://github.com/ojdkbuild/ojdkbuild/tags) instead:
+
+    git checkout <tag>
+
+Top level repository contains a number of submodules, to get all of them run:
 
     git submodule update --init
 

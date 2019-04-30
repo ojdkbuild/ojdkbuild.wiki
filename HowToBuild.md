@@ -4,6 +4,7 @@
  - [Build OpenJDK 8](#build-openjdk-8)
  - [Build OpenJDK 11](#build-openjdk-11)
  - [Build OpenJDK 12](#build-openjdk-12)
+ - [Installer and code signing](#installer-and-code-signing)
  - [Debug builds](#debug-builds)
  - [Development Builds](#development-builds)
 
@@ -105,6 +106,23 @@ Note: JDK Mission Control build files are NOT written to the `<ojdkbuild>/build`
 
     cd "upstream/jmc"
     git clean -dxf
+
+Installer and code signing
+--------------------------
+
+For some users it may be necessary to sign the produced native binaries (`.exe` and `.dll`) before packaging them into the MSI installer. It can be done the following way:
+
+    cmake .. <OPTIONS>
+    nmake installer_bundle
+
+`installer_bundle` target produces a `<jdk>.installer_bundle.zip` file that contains all the installer contents and the XML descriptor. Binaries in this bundle can be signed using code-signing certificate.
+
+After the signing, the following can be used to build the final MSI installer:
+
+    git clone https://github.com/ojdkbuild/tools_wix.git
+    cd <jdk>.installer_bundle
+    path\to\wix\bin\candle <jdk>.wix
+    path\to\wix\bin\light -sw1076 -ext WixUIExtension -ext WixUtilExtension <jdk>.wixobj 
 
 Debug builds
 ------------

@@ -1,3 +1,7 @@
+ - [OpenJDK 8 installation features](https://github.com/ojdkbuild/ojdkbuild/wiki/InstallerFeatures#openjdk-8-installation-features)
+ - [OpenJDK 11 installation features](https://github.com/ojdkbuild/ojdkbuild/wiki/InstallerFeatures#openjdk-11-installation-features)
+ - [OpenJDK 12 installation features](https://github.com/ojdkbuild/ojdkbuild/wiki/InstallerFeatures#openjdk-12-installation-features)
+
 OpenJDK 8 installation features
 -------------------------------
 
@@ -26,6 +30,29 @@ OpenJDK 8 installation features
  - `update_notifier`: notifier files and Task Scheduler tasks for it
 
 OpenJDK 11 installation features
+--------------------------------
+
+ - `jdk`: the same files ZIP bundle contains
+ - `jdk_registry_standard`: registry keys:
+
+    `HKLM\Software\JavaSoft\JDK`, entries:
+
+     - `CurrentVersion`: `<version>`
+
+    `HKLM\Software\JavaSoft\JDK\<version>`, entries:
+
+     - `JavaHome`: `[INSTALLDIR]`
+     - `RuntimeLib`: `[INSTALLDIR]\bin\server\jvm.dll`
+
+ - `jdk_env_path`: appends `[INSTALLDIR]\bin` to system `PATH` environment variable
+ - `jdk_env_java_home`: sets `[INSTALLDIR]` to system `JAVA_HOME` environment variable
+ - `jdk_env_vendor_java_home`: sets `[INSTALLDIR]` to system `OJDKBUILD_JAVA_HOME` environment variable ([issue](https://github.com/ojdkbuild/ojdkbuild/issues/49))
+ - `jdk_registry_jar`: association for JAR files, `Launch with OpenJDK` context menu ([issue](https://github.com/ojdkbuild/ojdkbuild/issues/33))
+ - `jmc`: JDK Mission Control files, installed into `[INSTALLDIR]\missioncontrol`
+ - `jmc_env`: appends `[INSTALLDIR]\missioncontrol` to system `PATH` environment variable
+
+
+OpenJDK 12 installation features
 --------------------------------
 
  - `jdk`: the same files ZIP bundle contains

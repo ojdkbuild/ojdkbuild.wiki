@@ -125,7 +125,7 @@ After the signing, the following can be used to build the final MSI installer:
 
     git clone https://github.com/ojdkbuild/tools_wix.git
     cd <jdk>.installer_bundle
-    path\to\wix\bin\candle <jdk>.wix
+    path\to\wix\bin\candle <jdk>.wxs
     path\to\wix\bin\light -sw1076 -ext WixUIExtension -ext WixUtilExtension <jdk>.wixobj 
 
 Debug builds

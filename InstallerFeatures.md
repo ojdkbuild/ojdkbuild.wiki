@@ -9,14 +9,32 @@ OpenJDK 8 installation features
  - `jdk_devel`: Development Kit Files
  - `jdk_registry_standard`: registry keys:
 
-    `HKLM\Software\JavaSoft\Java Runtime Environment\<version>` , entries:
+    `HKLM\Software\JavaSoft\Java Runtime Environment` , entries:
+
+     - `CurrentVersion`: `1.8`
+
+    `HKLM\Software\JavaSoft\Java Runtime Environment\1.8` , entries:
+
+     - `JavaHome`: `[INSTALLDIR]\jre\`
+     - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
+
+    `HKLM\Software\JavaSoft\Java Runtime Environment\1.8_<update>` , entries:
 
      - `JavaHome`: `[INSTALLDIR]\jre\`
      - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
 
  - `jdk_registry_standard_devel`: registry keys:
 
-    `HKLM\Software\JavaSoft\Java Development Kit\<version>`, entries:
+    `HKLM\Software\JavaSoft\Java Development Kit` , entries:
+
+     - `CurrentVersion`: `1.8`
+
+    `HKLM\Software\JavaSoft\Java Development Kit\1.8`, entries:
+
+     - `JavaHome`: `[INSTALLDIR]`
+     - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
+
+    `HKLM\Software\JavaSoft\Java Development Kit\1.8_<update>`, entries:
 
      - `JavaHome`: `[INSTALLDIR]`
      - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
@@ -40,9 +58,14 @@ OpenJDK 11 installation features
 
     `HKLM\Software\JavaSoft\JDK`, entries:
 
-     - `CurrentVersion`: `<version>`
+     - `CurrentVersion`: `11.0.<update>`
 
-    `HKLM\Software\JavaSoft\JDK\<version>`, entries:
+    `HKLM\Software\JavaSoft\JDK\11.0`, entries:
+
+     - `JavaHome`: `[INSTALLDIR]`
+     - `RuntimeLib`: `[INSTALLDIR]\bin\server\jvm.dll`
+
+    `HKLM\Software\JavaSoft\JDK\11.0.<update>`, entries:
 
      - `JavaHome`: `[INSTALLDIR]`
      - `RuntimeLib`: `[INSTALLDIR]\bin\server\jvm.dll`
@@ -63,9 +86,14 @@ OpenJDK 12 installation features
 
     `HKLM\Software\JavaSoft\JDK`, entries:
 
-     - `CurrentVersion`: `<version>`
+     - `CurrentVersion`: `12.0.<update>`
 
-    `HKLM\Software\JavaSoft\JDK\<version>`, entries:
+    `HKLM\Software\JavaSoft\JDK\12.0`, entries:
+
+     - `JavaHome`: `[INSTALLDIR]`
+     - `RuntimeLib`: `[INSTALLDIR]\bin\server\jvm.dll`
+
+    `HKLM\Software\JavaSoft\JDK\12.0.<update>`, entries:
 
      - `JavaHome`: `[INSTALLDIR]`
      - `RuntimeLib`: `[INSTALLDIR]\bin\server\jvm.dll`

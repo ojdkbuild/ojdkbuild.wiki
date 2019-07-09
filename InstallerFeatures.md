@@ -5,20 +5,23 @@
 OpenJDK 8 installation features
 -------------------------------
 
- - `jdk`: the same files ZIP bundle contains
+ - `jdk`: Runtime Environment files (excluding development tools)
+ - `jdk_devel`: Development Kit Files
  - `jdk_registry_standard`: registry keys:
-
-    `HKLM\Software\JavaSoft\Java Development Kit\<version>`, entries:
-
-     - `JavaHome`: `[INSTALLDIR]`
-     - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
 
     `HKLM\Software\JavaSoft\Java Runtime Environment\<version>` , entries:
 
      - `JavaHome`: `[INSTALLDIR]\jre\`
      - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
 
- - `jdk_env_path`: appends `[INSTALLDIR]\bin` to system `PATH` environment variable
+ - `jdk_registry_standard_devel`: registry keys:
+
+    `HKLM\Software\JavaSoft\Java Development Kit\<version>`, entries:
+
+     - `JavaHome`: `[INSTALLDIR]`
+     - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
+
+ - `jdk_env_path`: appends `[INSTALLDIR]\bin` and `[INSTALLDIR]\jre\bin` to system `PATH` environment variable
  - `jdk_env_java_home`: sets `[INSTALLDIR]` to system `JAVA_HOME` environment variable
  - `jdk_env_vendor_java_home`: sets `[INSTALLDIR]` to system `OJDKBUILD_JAVA_HOME` environment variable ([issue](https://github.com/ojdkbuild/ojdkbuild/issues/49))
  - `jdk_registry_jar`: association for JAR files, `Launch with OpenJDK` context menu ([issue](https://github.com/ojdkbuild/ojdkbuild/issues/33))

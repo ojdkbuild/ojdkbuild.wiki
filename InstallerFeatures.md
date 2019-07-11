@@ -18,7 +18,7 @@ OpenJDK 8 installation features
      - `JavaHome`: `[INSTALLDIR]\jre\`
      - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
 
-    `HKLM\Software\JavaSoft\Java Runtime Environment\1.8_<update>` , entries:
+    `HKLM\Software\JavaSoft\Java Runtime Environment\1.8.0_<update>` , entries:
 
      - `JavaHome`: `[INSTALLDIR]\jre\`
      - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
@@ -34,7 +34,7 @@ OpenJDK 8 installation features
      - `JavaHome`: `[INSTALLDIR]`
      - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`
 
-    `HKLM\Software\JavaSoft\Java Development Kit\1.8_<update>`, entries:
+    `HKLM\Software\JavaSoft\Java Development Kit\1.8.0_<update>`, entries:
 
      - `JavaHome`: `[INSTALLDIR]`
      - `RuntimeLib`: `[INSTALLDIR]\jre\bin\server\jvm.dll`

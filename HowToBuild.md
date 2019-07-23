@@ -70,7 +70,7 @@ Build installer with OpenJFX:
     cmake ../src/java-1.8.0-openjdk -G "NMake Makefiles" -Dopenjdk_ENABLE_OPENJFX=ON
     nmake installer
 
-Resulting artifacts are placed into `<ojdkbuild>/dist` directory.
+Resulting artifacts are placed into `<ojdkbuild>/dist` directory (`-Dopenjdk_DEST_DIR=path/to/dir` CMake option).
 
 Note: OpenJFX build files are NOT written to the `<ojdkbuild>/build` directory where CMake is run, but to the `<ojdkbuild>\upstream\openjfx-8u` directory. The following command may be used before the subsequent builds to ensure that OpenJFX source directory is clean:
 

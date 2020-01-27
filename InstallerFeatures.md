@@ -1,6 +1,6 @@
  - [OpenJDK 8 installation features](https://github.com/ojdkbuild/ojdkbuild/wiki/InstallerFeatures#openjdk-8-installation-features)
  - [OpenJDK 11 installation features](https://github.com/ojdkbuild/ojdkbuild/wiki/InstallerFeatures#openjdk-11-installation-features)
- - [OpenJDK 12 installation features](https://github.com/ojdkbuild/ojdkbuild/wiki/InstallerFeatures#openjdk-12-installation-features)
+ - [OpenJDK Latest installation features](https://github.com/ojdkbuild/ojdkbuild/wiki/InstallerFeatures#openjdk-latest-installation-features)
 
 OpenJDK 8 installation features
 -------------------------------
@@ -48,6 +48,7 @@ OpenJDK 8 installation features
  - `webstart_registry`: association for JNLP files and `jnlp://` URLs
  - `webstart_env`: appends `[INSTALLDIR]\webstart` to system `PATH` environment variable
  - `webstart_migrate`: migrate WebStart local settings and cache on update
+ - `webstart_plugin`: install `plugin.jar` file into `jre\lib`
  - `update_notifier`: notifier files and Task Scheduler tasks for it
 
 OpenJDK 11 installation features
@@ -78,7 +79,7 @@ OpenJDK 11 installation features
  - `jmc_env`: appends `[INSTALLDIR]\missioncontrol` to system `PATH` environment variable
 
 
-OpenJDK 12 installation features
+OpenJDK Latest installation features
 --------------------------------
 
  - `jdk`: the same files ZIP bundle contains
@@ -86,14 +87,14 @@ OpenJDK 12 installation features
 
     `HKLM\Software\JavaSoft\JDK`, entries:
 
-     - `CurrentVersion`: `12.0.<update>`
+     - `CurrentVersion`: `xx.0.<update>`
 
-    `HKLM\Software\JavaSoft\JDK\12.0`, entries:
+    `HKLM\Software\JavaSoft\JDK\xx.0`, entries:
 
      - `JavaHome`: `[INSTALLDIR]`
      - `RuntimeLib`: `[INSTALLDIR]\bin\server\jvm.dll`
 
-    `HKLM\Software\JavaSoft\JDK\12.0.<update>`, entries:
+    `HKLM\Software\JavaSoft\JDK\xx.0.<update>`, entries:
 
      - `JavaHome`: `[INSTALLDIR]`
      - `RuntimeLib`: `[INSTALLDIR]\bin\server\jvm.dll`

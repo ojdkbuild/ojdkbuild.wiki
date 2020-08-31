@@ -3,7 +3,7 @@
  - [CMake and other tools](#cmake-and-other-tools)
  - [Build OpenJDK 8](#build-openjdk-8)
  - [Build OpenJDK 11](#build-openjdk-11)
- - [Build OpenJDK 12](#build-openjdk-12)
+ - [Build OpenJDK latest](#build-openjdk-latest)
  - [Installer and code signing](#installer-and-code-signing)
  - [Debug builds](#debug-builds)
  - [Development Builds](#development-builds)
@@ -77,6 +77,11 @@ Note: OpenJFX build files are NOT written to the `<ojdkbuild>/build` directory w
     cd "upstream/openjfx-8u"
     git clean -dxf
 
+Likewise JDK Mission Control build files are NOT written to the `<ojdkbuild>/build` directory where CMake is run, but to the `<ojdkbuild>\upstream\jmc` directory. The following command may be used before the subsequent builds to ensure that JMC source directory is clean:
+
+    cd "upstream/jmc"
+    git clean -dxf
+
 Build OpenJDK 11
 ----------------
 
@@ -94,7 +99,7 @@ Note: JDK Mission Control build files are NOT written to the `<ojdkbuild>/build`
     cd "upstream/jmc"
     git clean -dxf
 
-Build OpenJDK 12
+Build OpenJDK latest
 ----------------
 
 Setup the environment:
@@ -103,7 +108,7 @@ Setup the environment:
 
 Build installer:
 
-    cmake ../src/java-12-openjdk -G "NMake Makefiles"
+    cmake ../src/java-<num>-openjdk -G "NMake Makefiles"
     nmake installer
 
 Note: JDK Mission Control build files are NOT written to the `<ojdkbuild>/build` directory where CMake is run, but to the `<ojdkbuild>\upstream\jmc` directory. The following command may be used before the subsequent builds to ensure that JMC source directory is clean:

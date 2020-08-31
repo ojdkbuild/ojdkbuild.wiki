@@ -3,7 +3,7 @@
  - [CMake and other tools](#cmake-and-other-tools)
  - [Build OpenJDK 8](#build-openjdk-8)
  - [Build OpenJDK 11](#build-openjdk-11)
- - [Build OpenJDK latest](#build-openjdk-latest)
+ - [Build OpenJDK Latest](#build-openjdk-latest)
  - [Installer and code signing](#installer-and-code-signing)
  - [Debug builds](#debug-builds)
  - [Development Builds](#development-builds)
@@ -99,7 +99,7 @@ Note: JDK Mission Control build files are NOT written to the `<ojdkbuild>/build`
     cd "upstream/jmc"
     git clean -dxf
 
-Build OpenJDK latest
+Build OpenJDK Latest
 ----------------
 
 Setup the environment:
